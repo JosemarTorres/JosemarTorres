@@ -1,4 +1,4 @@
-## Olá, eu sou o Josemar Torres, Engenheiro de Software com foco em backend! 👋
+## Olá, eu sou o Josemar Torres, Engenheiro de Software com foco em backend! 
  
 Formado pela UNDB, em São Luís (MA), e evoluindo como desenvolvedor fullstack.
  
